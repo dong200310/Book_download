@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/Scripts/python.exe \"图书/掌阅/test_simple.py\")",
+      "Bash(.venv/Scripts/python.exe \"图书/读书网/test.py\")",
+      "Bash(python 文本合并.py)"
+    ]
+  }
+}

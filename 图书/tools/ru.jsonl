@@ -1,0 +1,37 @@
+{"lang":"ru","image_id":"ru_class_screenshot_app_16SzKD6ki2ifjeJZjE25XxzbrkcmZe07","image_path":"ru\\class_screenshot_app_general_ru_class_screenshot_app_16SzKD6ki2ifjeJZjE25XxzbrkcmZe07.jpg","image_type":"screenshot","image_scene":"class_screenshot_app","image_sub_scene":"general","resolution":"1080*1920","collect_platform":"phone"}
+{"lang":"ru","image_id":"ru_photo_paper_handwritten_menu_HjeNWiw3p5wcF22H5RKXYeNMkkb8YY4p","image_path":"ru_photo_paper_handwritten_menu_general_ru_photo_paper_handwritten_menu_HjeNWiw3p5wcF22H5RKXYeNMkkb8YY4p.jpg","image_type":"photo","image_scene":"photo_paper_handwritten_menu","image_sub_scene":"general","resolution":"4000*6000","collect_platform":"phone"}
+{"lang":"ru","image_id":"ru_photo_sign_road_1a63cSaB8ceEMXc8AtPbwK7BycdXX08C","image_path":"ru_photo_sign_road_general_ru_photo_sign_road_1a63cSaB8ceEMXc8AtPbwK7BycdXX08C.jpg","image_type":"photo","image_scene":"photo_sign_road","image_sub_scene":"general","resolution":"1820*2749","collect_platform":"phone"}
+{"lang":"ru","image_id":"ru_photo_product_cosmetic_94HGQrHDCQGAFsyaM2MEb3DbazJKkN3B","image_path":"ru_photo_product_cosmetic_general_ru_photo_product_cosmetic_94HGQrHDCQGAFsyaM2MEb3DbazJKkN3B.jpg","image_type":"photo","image_scene":"photo_product_cosmetic","image_sub_scene":"general","resolution":"1080*1080","collect_platform":"phone"}
+{"lang":"ru","image_id":"ru_photo_paper_handwritten_file_zA0sC8JQ6GNn8cK9C3HHbDJh8aSsdfQQ","image_path":"ru_photo_paper_handwritten_file_general_ru_photo_paper_handwritten_file_zA0sC8JQ6GNn8cK9C3HHbDJh8aSsdfQQ.jpg","image_type":"photo","image_scene":"photo_paper_handwritten_file","image_sub_scene":"general","resolution":"3000*4000","collect_platform":"phone"}
+
+
+import requests
+
+cookies = {
+    'zh_choose': 'n',
+    '__51vcke__KZgABNNrbQtwhgCr': '25f0add8-d368-5452-bf87-03ef3b420dbc',
+    '__51vuft__KZgABNNrbQtwhgCr': '1777252455004',
+    '__51uvsct__KZgABNNrbQtwhgCr': '3',
+    '__vtins__KZgABNNrbQtwhgCr': '%7B%22sid%22%3A%20%2295c23415-e880-58ee-92b9-23decf659c03%22%2C%20%22vd%22%3A%209%2C%20%22stt%22%3A%20693947%2C%20%22dr%22%3A%206857%2C%20%22expires%22%3A%201777517058886%2C%20%22ct%22%3A%201777515258886%7D',
+}
+
+headers = {
+    'accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7',
+    'accept-language': 'zh-CN,zh;q=0.9,en;q=0.8,en-GB;q=0.7,en-US;q=0.6',
+    'cache-control': 'no-cache',
+    'pragma': 'no-cache',
+    'priority': 'u=0, i',
+    'referer': 'https://www.dushupai.com/book-tag-%E6%96%87%E5%AD%A6-3.html',
+    'sec-ch-ua': '"Microsoft Edge";v="147", "Not.A/Brand";v="8", "Chromium";v="147"',
+    'sec-ch-ua-mobile': '?0',
+    'sec-ch-ua-platform': '"Windows"',
+    'sec-fetch-dest': 'document',
+    'sec-fetch-mode': 'navigate',
+    'sec-fetch-site': 'same-origin',
+    'sec-fetch-user': '?1',
+    'upgrade-insecure-requests': '1',
+    'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36 Edg/147.0.0.0',
+    # 'cookie': 'zh_choose=n; __51vcke__KZgABNNrbQtwhgCr=25f0add8-d368-5452-bf87-03ef3b420dbc; __51vuft__KZgABNNrbQtwhgCr=1777252455004; __51uvsct__KZgABNNrbQtwhgCr=3; __vtins__KZgABNNrbQtwhgCr=%7B%22sid%22%3A%20%2295c23415-e880-58ee-92b9-23decf659c03%22%2C%20%22vd%22%3A%209%2C%20%22stt%22%3A%20693947%2C%20%22dr%22%3A%206857%2C%20%22expires%22%3A%201777517058886%2C%20%22ct%22%3A%201777515258886%7D',
+}
+
+response = requests.get('https://www.dushupai.com/book-tag-%E6%96%87%E5%AD%A6-2.html', cookies=cookies, headers=headers)
